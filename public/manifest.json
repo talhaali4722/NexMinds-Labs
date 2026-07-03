@@ -1,0 +1,16 @@
+{
+  "name": "NexMind Labs",
+  "short_name": "NexMind",
+  "description": "Engineering Tomorrow's Digital Intelligence",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#050816",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
